@@ -1,11 +1,11 @@
 .banner {
-    background-color: #001684;
+    background-color: #010736;
     display: flex;
     margin-top: 20px;
     align-items: center;
     border-top: solid;
     border-bottom: solid;
-    border-color: #112ebd;
+    border-color: #22396F;
     border-width: 10px;
     padding-left: 200px;
     padding-right: 200px;
@@ -20,8 +20,9 @@ h1 {
 }
 
 body {
-    background-color: #F2F0EF;
+    background-color: #f1ede2;
     margin: 0px;
+    font-family: system-ui, -apple-system, sans-serif;
 }
 
 main {
@@ -45,8 +46,25 @@ main {
 
 }
 
+.badges {
+    display: flex;
+    margin-top: 20px;
+}
+
+.paragraph {
+    background-color: white;
+    border: solid;
+    border-width: 5px;
+    border-color: #22396F;
+    margin: auto;
+    padding: 20px;
+    width: 50%;
+    height: 50%;
+    margin-top: 5%;
+}
+
 .navbar a:hover {
-    background-color: #1430ba;
+    background-color: #0e1968;
 }
 
 .navbar li{
@@ -58,3 +76,8 @@ main {
     margin-left: auto;
 
 }
+
+.wolf {
+    float: right;
+}
+
