@@ -63,6 +63,10 @@ main {
     margin-top: 5%;
 }
 
+.paragraph a:hover {
+    color:#7797e4;
+}
+
 .navbar a:hover {
     background-color: #0e1968;
 }
@@ -79,5 +83,30 @@ main {
 
 .wolf {
     float: right;
+    height: 150px;
+    width: auto;
+    border: solid;
+    border-width: 5px;
+    border-color: #22396F;
+    margin: 20px;
+}
+
+.snowglobe {
+    height: 300px;
+    width: auto;
+    border: solid;
+    border-width: 3px;
+    border-color: #7797e4;
+}
+
+footer {
+    background-color: #010736;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    border-top: solid;
+    border-bottom: solid;
+    border-color: #22396F;
+    border-width: 10px;
 }
 
