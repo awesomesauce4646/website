@@ -132,4 +132,37 @@ footer {
 .settings-line {
     display: flex;
     gap: 15px;
+    align-items: center;
 }
+
+button {
+    border: solid;
+    border-radius: 20px;
+    height: 30px;
+    color: white;
+    background-color: #010736;
+    border-color: #22396F;
+    
+}
+
+button:hover {
+    border: solid;
+    border-radius: 20px;
+    height: 30px;
+    color: white;
+    background-color: #0e1968;
+    border-color: #22396F;
+    
+}
+
+button:active {
+    border: solid;
+    border-radius: 20px;
+    height: 30px;
+    color: white;
+    background-color: #0e1968;
+    border-color: #22396F;
+    transform: scale(.9);
+}
+
+
