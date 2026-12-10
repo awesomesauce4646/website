@@ -23,6 +23,9 @@ body {
     background-color: #f1ede2;
     margin: 0px;
     font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 main {
@@ -61,6 +64,19 @@ main {
     width: 50%;
     height: 50%;
     margin-top: 5%;
+    margin-bottom: 30px;
+}
+.settings {
+    background-color: white;
+    border: solid;
+    border-width: 5px;
+    border-color: #22396F;
+    margin: auto;
+    padding: 20px;
+    width: 30%;
+    height: 50%;
+    margin-top: 5%;
+    margin-bottom: 30px;
 }
 
 .paragraph a:hover {
@@ -103,10 +119,17 @@ footer {
     background-color: #010736;
     color: white;
     text-align: center;
-    margin-top: 30px;
     border-top: solid;
     border-bottom: solid;
     border-color: #22396F;
     border-width: 10px;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    
 }
 
+.settings-line {
+    display: flex;
+    gap: 15px;
+}
