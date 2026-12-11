@@ -1,7 +1,6 @@
 .banner {
     background-color: #010736;
     display: flex;
-    margin-top: 20px;
     align-items: center;
     border-top: solid;
     border-bottom: solid;
@@ -61,9 +60,6 @@ main {
     border-color: #22396F;
     margin: auto;
     padding: 20px;
-    width: 50%;
-    height: 50%;
-    margin-top: 5%;
     margin-bottom: 30px;
 }
 .settings {
@@ -99,12 +95,13 @@ main {
 
 .wolf {
     float: right;
-    height: 150px;
+    height: 300px;
     width: auto;
     border: solid;
-    border-width: 5px;
+    border-width: 2px;
     border-color: #22396F;
     margin: 20px;
+    box-shadow: 7px 7px 0px black;
 }
 
 .snowglobe {
@@ -166,4 +163,19 @@ button:active {
     transform: scale(.9);
 }
 
+.homepage-container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    margin: 50px;
+}
 
+.intro {
+    grid-column: 1 / 2;
+}
+
+h2 {
+    font-size: 70px;
+
+}
