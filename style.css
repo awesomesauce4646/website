@@ -15,7 +15,8 @@ h1 {
     float: left;
     margin: 0px;
     margin-left: 20px;
-
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
 }
 
 body {
@@ -51,6 +52,7 @@ main {
 .badges {
     display: flex;
     margin-top: 20px;
+    gap: 10px;
 }
 
 .paragraph {
@@ -98,10 +100,21 @@ main {
     height: 300px;
     width: auto;
     border: solid;
-    border-width: 2px;
-    border-color: #22396F;
+    border-width: 1px;
+    border-color: black;
     margin: 20px;
+}
+
+.wolf-background {
+    width: 53%;
+    height: 98%;
+    border: solid;
+    border-width: 1px;
+    display: flex;
+    justify-content: center;
+    background-color: #FFFCF4;
     box-shadow: 7px 7px 0px black;
+
 }
 
 .snowglobe {
@@ -171,11 +184,63 @@ button:active {
     margin: 50px;
 }
 
+.skills-container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    margin: 50px;
+}
+
+.skills-background {
+    background-color: #FFFCF4;
+    border-radius: 10px;
+    width: 800px;
+    padding: 20px;
+    border: solid;
+    border-width: 1px;
+}
+
 .intro {
     grid-column: 1 / 2;
 }
 
+.intro h3 {
+    font-size: 30px;
+}
+
 h2 {
     font-size: 70px;
+    font-family: "Space Grotesk", sans-serif;
 
+}
+
+.skillsText {
+    font-size: 50px;
+
+}
+
+h3 {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.introText {
+    margin-top: -30px;
+}
+
+
+
+.space-grotesk {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+hr {
+    display: block;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left: auto;
+    margin-right: auto;
 }

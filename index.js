@@ -1,7 +1,10 @@
 if (localStorage.getItem("darkMode") === "on") {
     document.body.style.backgroundColor = "#161618";
+    document.body.style.color = "white";
+
 } else {
     document.body.style.backgroundColor = "#f1ede2";
+    document.body.style.color = "black";
 }
 
 const backgroundToggle = document.querySelector('button');
@@ -22,10 +25,12 @@ if (backgroundToggle) {
             document.body.style.backgroundColor = "#f1ede2";
             localStorage.setItem("darkMode", "off");
             onOrOffText.textContent = "OFF";
+            document.body.style.color = "black";
         } else {
             document.body.style.backgroundColor = "#161618";
             localStorage.setItem("darkMode", "on");
             onOrOffText.textContent = "ON";
+            document.body.style.color = "white";
         }
     }
 
