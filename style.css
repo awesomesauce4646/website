@@ -204,6 +204,23 @@ button:active {
 
 }
 
+.settings-container {
+    justify-content: center;
+    gap: 50px;   
+    margin: auto;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+
+.settings-card {
+    background-color: #FFFCF4;
+    border-radius: 10px;
+    width: 30%;
+    padding: 20px;
+    border: solid;
+    border-width: 1px;
+}
+
 .contact-card {
     background-color: #FFFCF4;
     border-radius: 10px;
@@ -249,6 +266,7 @@ h2 {
 .projectsText {
     margin: 50px;
 
+
 }
 
 .skillsText {
@@ -281,3 +299,33 @@ hr {
     margin-right: auto;
 }
 
+/*
+Source - https://stackoverflow.com/a/30680994
+Posted by Anirban Bhui, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-12, License - CC BY-SA 4.0
+*/
+
+html {
+    overflow: scroll;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar {
+    width: 0;  /* Remove scrollbar space */
+    background: transparent;  /* Optional: just make scrollbar invisible */
+}
+/* Optional: show position indicator in red */
+::-webkit-scrollbar-thumb {
+    background: #FF0000;
+}
+
+
+.gmail {
+    width: 50px;
+    height: auto;
+    margin-left: 30px;
+}
+
+.contact-line {
+    display: flex;
+    align-items: center;
+}
