@@ -7,6 +7,8 @@ if (localStorage.getItem("darkMode") === "on") {
     document.body.style.color = "black";
 }
 
+// TODO: FIX DARK MODE ON CARDS 
+
 const backgroundToggle = document.querySelector('button');
 
 if (backgroundToggle) {
