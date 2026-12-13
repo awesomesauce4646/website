@@ -6,8 +6,8 @@
     border-bottom: solid;
     border-color: #22396F;
     border-width: 10px;
-    padding-left: 200px;
-    padding-right: 200px;
+    padding-left: 50px;
+    padding-right: 175px;
 }
 
 h1 {
@@ -184,7 +184,13 @@ button:active {
     gap: 150px;
     margin: 50px;
 }
-
+.contact-container {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+    margin: 50px;
+}
 .skills-container {
     display: grid;
     justify-content: center;
@@ -224,11 +230,12 @@ button:active {
 .contact-card {
     background-color: #FFFCF4;
     border-radius: 10px;
-    width: 50%;
+    width: 100%;
     padding: 20px;
     border: solid;
     border-width: 1px;
-    margin-left: 50px;
+    margin-left: -100px;
+    margin-top: 30px;
 }
 
 .project-card {
@@ -238,6 +245,23 @@ button:active {
     padding: 20px;
     border: solid;
     border-width: 1px;
+}
+
+#subline {
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: -5px;
+    color: rgb(89, 89, 89);
+}
+
+.contact-card hr {
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.contact-card h3 {
+    font-size: 25px;
 }
 
 .skills-background {
@@ -264,10 +288,16 @@ h2 {
 }
 
 .projectsText {
-    margin: 50px;
+    margin-left: 50px;
 
 
 }
+
+.projectsText h2{
+    margin-bottom: auto;
+}
+
+
 
 .skillsText {
     font-size: 50px;
@@ -297,6 +327,11 @@ hr {
     margin-bottom: 50px;
     margin-left: auto;
     margin-right: auto;
+}
+
+.projectsText hr {
+    margin-top: auto;
+    margin-top: 50px;
 }
 
 /*
