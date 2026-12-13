@@ -247,6 +247,15 @@ button:active {
     border-width: 1px;
 }
 
+.contactsText {
+    margin-bottom: 0px;
+}
+
+.contact-card a {
+    font-size: 20px;
+}
+
+
 #subline {
     font-size: 14px;
     margin-top: -10px;
