@@ -68,7 +68,7 @@ main {
 }
 
 .badges img:hover {
-    width: 200px;
+    transform: scale(1.1);
 }
 
 .paragraph {
@@ -403,4 +403,9 @@ html {
   25% { transform: translate(1px, -2px) rotate(-1deg); }
   50% { transform: translate(-1px, 2px) rotate(1deg); }
   75% { transform: translate(1px, -2px) rotate(-1deg);}
+}
+
+.no-animations * {
+    animation: none !important;
+    transition: none !important;
 }

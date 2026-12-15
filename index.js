@@ -1,13 +1,38 @@
 const cards = document.querySelectorAll(".project-card, .settings-card, .contact-card, .skills-background");
 var soundOn = true;
+var animationsOn = localStorage.getItem("animations") !== "off";
+
+applyAnimations(animationsOn);
 
 function toggleSound() {
-    const onOrOffText = backgroundToggle.querySelector("strong");
+    const onOrOffText = document.getElementById("sound-toggle").querySelector("strong");
     soundOn = !soundOn;
     if (soundOn) {
         onOrOffText.textContent = "ON";
     } else {
         onOrOffText.textContent = "OFF";
+    }
+}
+
+
+function toggleAnimations() {
+    const animBtn = document.getElementById("animations-toggle");
+    const onOrOffText = animBtn ? animBtn.querySelector("strong") : null;
+
+    animationsOn = !animationsOn;
+    localStorage.setItem("animations", animationsOn ? "on" : "off");
+    applyAnimations(animationsOn);
+
+    if (onOrOffText) {
+        onOrOffText.textContent = animationsOn ? "ON" : "OFF";
+    }
+}
+
+function applyAnimations(enabled) {
+    if (enabled) {
+        document.body.classList.remove("no-animations");
+    } else {
+        document.body.classList.add("no-animations");
     }
 }
 
