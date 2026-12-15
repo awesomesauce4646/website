@@ -1,3 +1,11 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+img, iframe {
+    max-width: 100%;
+}
+
 .banner {
     background-color: #010736;
     display: flex;
@@ -6,13 +14,12 @@
     border-bottom: solid;
     border-color: #22396F;
     border-width: 10px;
-    padding-left: 50px;
-    padding-right: 175px;
+    padding-left: clamp(16px, 4vw, 50px);
+    padding-right: clamp(0px, 9vw, 175px);
 }
 
 h1 {
     color: white;
-    float: left;
     margin: 0px;
     margin-left: 20px;
     font-family: "Space Grotesk", sans-serif;
@@ -29,24 +36,30 @@ body {
 }
 
 main {
-    margin-left: 20px;
-    margin-right: 20px;
+    margin-left: clamp(12px, 3vw, 20px);
+    margin-right: clamp(12px, 3vw, 20px);
 }
 
 .navbar ul {
     list-style-type: none;
     padding: 0px;
     margin: 0px;
+    display: flex;
 }
 
-.navbar a{
+a {
+    color: rgb(65, 110, 223);
+}
+
+a:hover {
+    color: rgb(129, 134, 225);
+}
+
+.navbar a {
     color: white;
     text-decoration: none;
-    padding: 15px;
     display: block;
-    padding-left: 50px;
-    padding-right: 50px;
-
+    padding: 15px clamp(14px, 3vw, 50px);
 }
 
 .navbar a.active {
@@ -61,8 +74,17 @@ main {
     border-bottom-color: #9bb5f0;
 }
 
+.navbar a:hover {
+    background-color: #0e1968;
+}
+
+.navbar {
+    margin-left: auto;
+}
+
 .badges {
     display: flex;
+    flex-wrap: wrap;
     margin-top: 20px;
     gap: 10px;
 }
@@ -76,11 +98,10 @@ main {
     border: solid;
     border-width: 5px;
     border-color: #22396F;
-    margin: auto;
     padding: 20px;
-    margin-bottom: 30px;
-    margin: 100px;
+    margin: clamp(20px, 6vw, 100px);
 }
+
 .settings {
     background-color: white;
     border: solid;
@@ -95,27 +116,14 @@ main {
 }
 
 .paragraph a:hover {
-    color:#7797e4;
-}
-
-.navbar a:hover {
-    background-color: #0e1968;
-}
-
-.navbar li{
-    float: left;
-
-}
-
-.navbar {
-    margin-left: auto;
-
+    color: #7797e4;
 }
 
 .wolf {
-    float: right;
     height: 300px;
+    max-width: 100%;
     width: auto;
+    object-fit: cover;
     border: solid;
     border-width: 1px;
     border-color: black;
@@ -131,12 +139,13 @@ main {
     justify-content: center;
     background-color: #FFFCF4;
     box-shadow: 7px 7px 0px black;
-
 }
 
-.snowglobe {
+.projectImage {
     height: 300px;
+    max-width: 100%;
     width: auto;
+    object-fit: cover;
     border: solid;
     border-width: 3px;
     border-color: #7797e4;
@@ -153,11 +162,11 @@ footer {
     margin-top: auto;
     display: flex;
     justify-content: center;
-    
 }
 
 .settings-line {
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
     align-items: center;
 }
@@ -170,7 +179,6 @@ button {
     color: white;
     background-color: #010736;
     border-color: #22396F;
-    
 }
 
 button:hover {
@@ -180,7 +188,6 @@ button:hover {
     color: white;
     background-color: #0e1968;
     border-color: #22396F;
-    
 }
 
 button:active {
@@ -193,51 +200,56 @@ button:active {
     transform: scale(.9);
 }
 
+/* ---------- Page layouts ---------- */
+
 .homepage-container {
     display: grid;
     justify-content: center;
-    grid-template-columns: 1fr 1fr;
-    gap: 150px;
-    margin: 50px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(30px, 8vw, 150px);
+    margin: clamp(20px, 4vw, 50px);
 }
+
 .contact-container {
+    --contact-gap: clamp(30px, 8vw, 150px);
     display: grid;
     justify-content: center;
-    grid-template-columns: 1fr 1fr;
-    gap: 150px;
-    margin: 50px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--contact-gap);
+    margin: clamp(20px, 4vw, 50px);
 }
+
 .skills-container {
     display: grid;
     justify-content: center;
-    grid-template-columns: 1fr 1fr;
-    gap: 150px;
-    margin: 50px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: clamp(30px, 8vw, 150px);
+    margin: clamp(20px, 4vw, 50px);
 }
 
 .projects-container {
     display: grid;
     justify-content: center;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;   
-    margin: auto;
-    margin-left: 50px;
-    margin-bottom: 50px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px;
+    margin: 0 clamp(16px, 4vw, 50px) 50px clamp(16px, 4vw, 50px);
+}
 
+.projects-container > * {
+    min-width: 0;
 }
 
 .settings-container {
     justify-content: center;
-    gap: 50px;   
-    margin: auto;
-    margin-left: 50px;
-    margin-bottom: 50px;
+    gap: 50px;
+    margin: 0 clamp(16px, 4vw, 50px) 50px clamp(16px, 4vw, 50px);
 }
 
 .settings-card {
     background-color: #FFFCF4;
     border-radius: 10px;
     width: 30%;
+    min-width: min(100%, 300px);
     padding: 20px;
     border: solid;
     border-width: 1px;
@@ -250,7 +262,7 @@ button:active {
     padding: 20px;
     border: solid;
     border-width: 1px;
-    margin-left: -100px;
+    margin-left: calc(var(--contact-gap) * -0.6);
     margin-top: 30px;
 }
 
@@ -263,14 +275,20 @@ button:active {
     border-width: 1px;
 }
 
+.project-card iframe {
+    display: block;
+    width: 100%;
+    max-width: 580px;
+}
+
 .contactsText {
     margin-bottom: 0px;
 }
 
 .contact-card a {
     font-size: 20px;
+    overflow-wrap: anywhere;
 }
-
 
 #subline {
     font-size: 14px;
@@ -292,7 +310,8 @@ button:active {
 .skills-background {
     background-color: #FFFCF4;
     border-radius: 10px;
-    width: 800px;
+    width: 100%;
+    max-width: 800px;
     padding: 20px;
     border: solid;
     border-width: 1px;
@@ -303,30 +322,25 @@ button:active {
 }
 
 .intro h3 {
-    font-size: 30px;
+    font-size: clamp(22px, 4vw, 30px);
 }
 
 h2 {
-    font-size: 70px;
+    font-size: clamp(40px, 8vw, 70px);
     font-family: "Space Grotesk", sans-serif;
-
+    overflow-wrap: anywhere;
 }
 
 .projectsText {
-    margin-left: 50px;
-
-
+    margin-left: clamp(16px, 4vw, 50px);
 }
 
-.projectsText h2{
+.projectsText h2 {
     margin-bottom: auto;
 }
 
-
-
 .skillsText {
-    font-size: 50px;
-
+    font-size: clamp(32px, 5vw, 50px);
 }
 
 h3 {
@@ -337,25 +351,24 @@ h3 {
     margin-top: -30px;
 }
 
-
-
 .space-grotesk {
-  font-family: "Space Grotesk", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
 }
+
+
 
 hr {
     display: block;
-    margin-top: 100px;
+    margin-top: clamp(40px, 8vw, 100px);
     margin-bottom: 50px;
     margin-left: auto;
     margin-right: auto;
 }
 
 .projectsText hr {
-    margin-top: auto;
     margin-top: 50px;
 }
 
@@ -370,14 +383,12 @@ html {
     overflow-x: hidden;
 }
 ::-webkit-scrollbar {
-    width: 0;  /* Remove scrollbar space */
-    background: transparent;  /* Optional: just make scrollbar invisible */
+    width: 0;
+    background: transparent;
 }
-/* Optional: show position indicator in red */
 ::-webkit-scrollbar-thumb {
     background: #FF0000;
 }
-
 
 .contact-images {
     width: auto;
@@ -390,22 +401,129 @@ html {
     align-items: center;
 }
 
+
 .project-card:hover {
-  /* Start the shake animation and make the animation last for 0.5 seconds */
-  animation: shake .60s;
-
-  /* When the animation is finished, start again */
-
+    animation: shake .60s;
 }
 
 @keyframes shake {
-  0% { transform: translate(1px, 1px) rotate(0deg); }
-  25% { transform: translate(1px, -2px) rotate(-1deg); }
-  50% { transform: translate(-1px, 2px) rotate(1deg); }
-  75% { transform: translate(1px, -2px) rotate(-1deg);}
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    25% { transform: translate(1px, -2px) rotate(-1deg); }
+    50% { transform: translate(-1px, 2px) rotate(1deg); }
+    75% { transform: translate(1px, -2px) rotate(-1deg); }
 }
 
 .no-animations * {
     animation: none !important;
     transition: none !important;
+}
+
+/* ---------- Responsive ---------- */
+
+/* Touch screens: bigger tap targets */
+@media (pointer: coarse) {
+    button {
+        width: 64px;
+        height: 44px;
+    }
+    button:hover,
+    button:active {
+        height: 44px;
+    }
+}
+
+/* Respect the OS "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Tablets and below: stack the two-column layouts */
+@media (max-width: 900px) {
+    .homepage-container,
+    .contact-container,
+    .skills-container,
+    .projects-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .intro {
+        grid-column: auto;
+    }
+
+    .wolf-background {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .contact-card {
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .settings-card {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .introText {
+        margin-top: -15px;
+    }
+}
+
+/* Phones: header stacks, nav becomes a full-width row */
+@media (max-width: 700px) {
+    .banner {
+        flex-direction: column;
+        align-items: stretch;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    h1 {
+        margin: 16px 0 12px;
+        text-align: center;
+    }
+
+    .navbar {
+        margin-left: 0;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+    }
+
+    .navbar li {
+        flex: 1 1 50%;
+    }
+
+    .navbar a {
+        text-align: center;
+        padding: 14px 8px;
+    }
+
+    .wolf {
+        height: 220px;
+        margin: 12px;
+    }
+
+    .snowglobe {
+        height: auto;
+    }
+
+    .contact-card a {
+        font-size: 18px;
+    }
+
+    .contact-card h3 {
+        font-size: 22px;
+    }
 }
