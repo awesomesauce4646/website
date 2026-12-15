@@ -49,10 +49,26 @@ main {
 
 }
 
+.navbar a.active {
+    background-color: #0e1968;
+    color: #7797e4;
+    border-bottom: 3px solid #7797e4;
+}
+
+.navbar a.active:hover {
+    background-color: #16248a;
+    color: #9bb5f0;
+    border-bottom-color: #9bb5f0;
+}
+
 .badges {
     display: flex;
     margin-top: 20px;
     gap: 10px;
+}
+
+.badges img:hover {
+    width: 200px;
 }
 
 .paragraph {
@@ -149,7 +165,7 @@ footer {
 button {
     width: 50px;
     border: solid;
-    border-radius: 20px;
+    border-radius: 5px;
     height: 30px;
     color: white;
     background-color: #010736;
@@ -159,7 +175,7 @@ button {
 
 button:hover {
     border: solid;
-    border-radius: 20px;
+    border-radius: 5px;
     height: 30px;
     color: white;
     background-color: #0e1968;
@@ -169,7 +185,7 @@ button:hover {
 
 button:active {
     border: solid;
-    border-radius: 20px;
+    border-radius: 5px;
     height: 30px;
     color: white;
     background-color: #0e1968;

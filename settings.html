@@ -25,12 +25,12 @@
                         <a href ="contacts.html"><strong>Contacts</strong></a>
                     </li>
                     <li>
-                        <a href ="settings.html"><strong>Settings</strong></a>
+                        <a href ="settings.html" class = "active"><strong>Settings</strong></a>
                     </li>
                 </ul>
             </nav>
         </header>
- <main> <!-- TODO: make dark toggle work -->
+ <main> <!-- TODO: make all settings work -->
         <section>
             <div class = "settings-container">
                 <h2>Settings</h2>
@@ -38,7 +38,15 @@
                 <p>Need to adjust something? You've come to the right place!</p>
                 <div class = "settings-line">
                     <p>Dark Mode Toggle:</p>
-                    <button><strong>OFF</strong></button>
+                    <button onclick="playClickSound()"><strong>OFF</strong></button>
+                </div>
+                <div class = "settings-line">
+                    <p>Animations Toggle:</p>
+                    <button onclick="playClickSound()"><strong>OFF</strong></button>
+                </div>
+                  <div class = "settings-line">
+                    <p>Sound Toggle:</p>
+                    <button onclick="playClickSound();toggleSound()"><strong>OFF</strong></button>
                 </div>
                 </div>
             </div>

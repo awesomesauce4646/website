@@ -1,4 +1,15 @@
-const cards = document.querySelectorAll(".project-card, .settings-card, .contact-card, .skill-card");
+const cards = document.querySelectorAll(".project-card, .settings-card, .contact-card, .skills-background");
+var soundOn = true;
+
+function toggleSound() {
+    const onOrOffText = backgroundToggle.querySelector("strong");
+    soundOn = !soundOn;
+    if (soundOn) {
+        onOrOffText.textContent = "ON";
+    } else {
+        onOrOffText.textContent = "OFF";
+    }
+}
 
 function applyTheme(isDark) {
     if (isDark) {
@@ -51,4 +62,11 @@ if (backgroundToggle) {
     }
 
     backgroundToggle.addEventListener("click", darkModeToggle);
+}
+
+function playClickSound() {
+    if (soundOn) {
+        var click = new Audio('click.mp3');
+        click.play();
+    }
 }
