@@ -401,8 +401,19 @@ html {
     align-items: center;
 }
 
+h1 a {
+    color: white;
+}
+
+h1 a:hover {
+    color: rgb(210, 210, 210);
+}
 
 .project-card:hover {
+    animation: shake .60s;
+}
+
+.wolf-background:hover {
     animation: shake .60s;
 }
 
