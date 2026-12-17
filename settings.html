@@ -33,19 +33,28 @@
  <main>
         <section>
             <div class = "settings-container">
-                <h2>Settings</h2>
+                <div>
+                    <h2>Settings</h2>
+                    <p>Configure your preferences here!</p>
+                </div>
                 <div class = "settings-card">
-                <p>Need to adjust something? You've come to the right place!</p>
+                <h3>Need to adjust something?</h3>
+                <hr>
                 <div class = "settings-line">
                     <p>Dark Mode Toggle:</p>
+                    <p class = "subline">Switch between light and dark mode.</p>
                     <button id="dark-mode-toggle"onclick="playClickSound()"><strong>OFF</strong></button>
                 </div>
+                <hr>
                 <div class = "settings-line">
                     <p>Animations Toggle:</p>
+                    <p class = "subline">Enable or disable animations on cards.</p>
                     <button id="animations-toggle" onclick="playClickSound(); toggleAnimations()"><strong>ON</strong></button>
                 </div>
+                <hr>
                   <div class = "settings-line">
                     <p>Sound Toggle:</p>
+                    <p class = "subline">Turn on or turn off button sound effects.</p>
                     <button id="sound-toggle" onclick="playClickSound(); toggleSound()"><strong>ON</strong></button>
                 </div>
                 </div>

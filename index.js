@@ -37,12 +37,14 @@ function applyAnimations(enabled) {
 }
 
 function applyTheme(isDark) {
-    const subline = document.getElementById("subline");
+    const sublines = document.querySelectorAll(".subline");
 
     if (isDark) {
         document.body.style.backgroundColor = "#161618";
         document.body.style.color = "white";
-        if (subline) subline.style.color = "rgb(198, 198, 198)";
+        sublines.forEach(function (subline) {
+            subline.style.setProperty("color", "rgb(150, 150, 150)", "important");
+        });
         cards.forEach(function (card) {
             card.style.backgroundColor = "#2c2c2f";
             card.style.color = "white";
@@ -50,7 +52,9 @@ function applyTheme(isDark) {
     } else {
         document.body.style.backgroundColor = "#f1ede2";
         document.body.style.color = "black";
-        if (subline) subline.style.color = "rgb(89, 89, 89)";
+        sublines.forEach(function (subline) {
+            subline.style.setProperty("color", "rgb(89, 89, 89)", "important");
+        });
         cards.forEach(function (card) {
             card.style.backgroundColor = "#FFFCF4";
             card.style.color = "black";
